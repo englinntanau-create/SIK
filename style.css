@@ -1,136 +1,18 @@
-
-/* RESET DASAR */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #f1f5f9;
-    color: #1e293b;
-}
-
-/* HEADER */
-header {
-    background: #166534;
-    color: white;
-    padding: 25px 40px;
-}
-
-header h1 {
-    margin-bottom: 8px;
-}
-
-header p {
-    color: #dcfce7;
-}
-
-/* KONTEN UTAMA */
-main {
-    max-width: 1200px;
-    margin: 30px auto;
-    padding: 0 20px;
-}
-
-section {
-    background: white;
-    padding: 25px;
-    margin-bottom: 25px;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-}
-
-h2 {
-    margin-bottom: 20px;
-    color: #166534;
-}
-
-/* DASHBOARD */
-.statistik {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.kartu {
-    background: #dcfce7;
-    padding: 25px;
-    border-radius: 10px;
-    text-align: center;
-    border-left: 5px solid #16a34a;
-}
-
-.kartu h3 {
-    font-size: 16px;
-    margin-bottom: 12px;
-}
-
-.kartu p {
-    font-size: 30px;
-    font-weight: bold;
-    color: #166534;
-}
-
-/* PENCARIAN */
-#pencarian {
-    width: 100%;
-    padding: 12px;
-    margin-bottom: 20px;
-    border: 1px solid #cbd5e1;
-    border-radius: 6px;
-    font-size: 15px;
-}
-
-/* TABEL */
-.tabel-container {
-    width: 100%;
-    overflow-x: auto;
-}
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-    min-width: 650px;
-}
-
-th {
-    background: #166534;
-    color: white;
-    padding: 14px;
-    text-align: left;
-}
-
-td {
-    padding: 13px;
-    border-bottom: 1px solid #e2e8f0;
-}
-
-tbody tr:hover {
-    background: #f0fdf4;
-}
-
-/* FOOTER */
-footer {
-    background: #14532d;
-    color: white;
-    text-align: center;
-    padding: 18px;
-    margin-top: 40px;
-}
-
-/* RESPONSIVE */
-@media (max-width: 700px) {
-    header {
-        padding: 20px;
-    }
-
-    .statistik {
-        grid-template-columns: 1fr;
-    }
-
-    main {
-        padding: 0 12px;
-    }
-}
+body{font-family:Arial;margin:0;background:#eef2f7}
+.header{background:#1e3a5f;color:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center}
+.header h1{margin:0;font-size:22px}
+.container{padding:20px}
+.cards{display:flex;gap:15px;flex-wrap:wrap}
+.card{background:#fff;padding:15px;border-radius:10px;flex:1;min-width:150px;box-shadow:0 2px 5px #ccc}
+.card b{font-size:24px}
+.toolbar{background:#fff;padding:12px;border-radius:10px;display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}
+input,select{padding:8px;border:1px solid #ccc;border-radius:6px}
+button{padding:9px 14px;border:none;border-radius:6px;cursor:pointer;background:#2563eb;color:#fff}
+button.hijau{background:#16a34a}
+button.merah{background:#dc2626}
+table{width:100%;background:#fff;border-collapse:collapse}
+th,td{padding:9px;border-bottom:1px solid #ddd;text-align:left;font-size:13px}
+th{background:#1e3a5f;color:#fff}
+#form{display:none;background:#fff;padding:15px;border-radius:10px;margin-bottom:15px}
+.badge{background:#dcfce7;color:#166534;padding:3px 8px;border-radius:10px;font-size:11px}
+.badge.off{background:#fee2e2;color:#991b1b}
