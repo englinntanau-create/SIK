@@ -73,8 +73,12 @@ function simpan(){
 function edit(id){ let x=data.find(v=>v.id==id); editId=id; document.getElementById('form').style.display='block'; document.getElementById('fNip').value=x.nip; document.getElementById('fNama').value=x.nama; document.getElementById('fJabatan').value=x.jabatan; document.getElementById('fDepartemen').value=x.departemen; document.getElementById('fEmail').value=x.email; document.getElementById('fHp').value=x.noHp; document.getElementById('fTgl').value=x.tanggalMasuk; document.getElementById('fStat').value=x.status; }
 function hapus(id){ if(confirm('Hapus pegawai ini?')){ data=data.filter(x=>x.id!=id); save(); tampil(); } }
 function exportCSV(){
-  let csv='NIP,Nama,Jabatan,Departemen,Email,NoHP,TanggalMasuk,Status\n'+data.map(x=>`${x.nip},${x.nama},${x.jabatan},${x.departemen},${x.email},${x.noHp},${x.tanggalMasuk},${x.status}`).join('\n');
-  let a=document.createElement('a'); a.href='data:text/csv;charset=utf-8,[STRIPPED]
-  a.download='data-pegawai.csv'; a.click();
+  let csv = 'NIP,Nama,Jabatan,Departemen,Email,NoHP,TanggalMasuk,Status\n' + data.map(x => x.nip + ',' + x.nama + ',' + x.jabatan + ',' + x.departemen + ',' + x.email + ',' + x.noHp + ',' + x.tanggalMasuk + ',' + x.status).join('\n');
+  let blob = new Blob([csv], {type: 'text/csv'});
+  let a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'data-pegawai.csv';
+  a.click();
 }
+tampil();
 tampil();
