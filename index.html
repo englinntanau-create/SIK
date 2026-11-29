@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Informasi Kepegawaian</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+<body>
+
+<!-- HALAMAN LOGIN ADMIN -->
+<section id="loginSection" class="login-section">
+    <h2>Login Administrator</h2>
+    <p>Silakan masuk untuk mengelola data kepegawaian.</p>
+
+    <form id="loginForm">
+        <label for="emailLogin">Email Administrator</label>
+        <input
+            type="email"
+            id="emailLogin"
+            placeholder="Masukkan email administrator"
+            required
+        >
+
+        <label for="passwordLogin">Password</label>
+        <input
+            type="password"
+            id="passwordLogin"
+            placeholder="Masukkan password"
+            required
+        >
+
+        <button type="submit" id="loginButton">
+            Login
+        </button>
+
+        <p id="pesanLogin"></p>
+    </form>
+</section>
+
+    <header>
+        <h1>Sistem Informasi Kepegawaian</h1>
+        <p>SIK - Sistem Pengelolaan Data Pegawai</p>
+    </header>
+
+    <main>
+
+<!-- HALAMAN LOGIN ADMIN -->
+<section id="loginSection" class="login-section">
+    <h2>Login Administrator</h2>
+    <p>Silakan masuk untuk mengelola data kepegawaian.</p>
+
+    <form id="loginForm">
+        <label for="emailLogin">Email Administrator</label>
+        <input
+            type="email"
+            id="emailLogin"
+            placeholder="Masukkan email administrator"
+            required
+        >
+
+        <label for="passwordLogin">Password</label>
+        <input
+            type="password"
+            id="passwordLogin"
+            placeholder="Masukkan password"
+            required
+        >
+
+        <button type="submit" id="loginButton">
+            Login
+        </button>
+
+        <p id="pesanLogin"></p>
+    </form>
+</section>
+        <section class="dashboard">
+            <h2>Dashboard Kepegawaian</h2>
+
+            <div class="statistik">
+                <div class="kartu">
+                    <h3>Total Pegawai</h3>
+                    <p id="totalPegawai">0</p>
+                </div>
+
+                <div class="kartu">
+                    <h3>Pegawai Tetap</h3>
+                    <p id="pegawaiTetap">0</p>
+                </div>
+
+                <div class="kartu">
+                    <h3>Pegawai Kontrak</h3>
+                    <p id="pegawaiKontrak">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="data-pegawai">
+            <h2>Data Pegawai</h2>
+
+            <input
+                type="text"
+                id="pencarian"
+                placeholder="Cari nama atau NIP pegawai..."
+            >
+
+            <div class="tabel-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>NIP</th>
+                            <th>Nama Pegawai</th>
+                            <th>Jabatan</th>
+                            <th>Unit Kerja</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabelPegawai">
+                        <tr>
+                            <td colspan="6">Memuat data pegawai...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sistem Informasi Kepegawaian</p>
+    </footer>
+
+    <!-- Library Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- File JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

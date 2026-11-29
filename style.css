@@ -1,0 +1,136 @@
+
+/* RESET DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+/* HEADER */
+header {
+    background: #166534;
+    color: white;
+    padding: 25px 40px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #dcfce7;
+}
+
+/* KONTEN UTAMA */
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #166534;
+}
+
+/* DASHBOARD */
+.statistik {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.kartu {
+    background: #dcfce7;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    border-left: 5px solid #16a34a;
+}
+
+.kartu h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.kartu p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #166534;
+}
+
+/* PENCARIAN */
+#pencarian {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* TABEL */
+.tabel-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th {
+    background: #166534;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tbody tr:hover {
+    background: #f0fdf4;
+}
+
+/* FOOTER */
+footer {
+    background: #14532d;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+    header {
+        padding: 20px;
+    }
+
+    .statistik {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+}
